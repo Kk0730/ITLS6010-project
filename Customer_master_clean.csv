@@ -1,0 +1,165 @@
+customer_id,customer_name,address_line,phone,email,website,customer_type,state_region
+CUS001,Zhang C H,"88 Sussex St, Sydney, NSW 2001",0478 707 649,,,Foodservice Distributors,Australia
+CUS002,AVO Trading,5 Armiger Court Holden Hill SA 5088,08 8395 7548,orders@avotrading.com.au,http://www.avotrading.com.au,Foodservice Distributors,Australia
+CUS003,Bell Bird Food Service,"Unit 5, 26 Megalong St Katoomba NSW 2780",02 5845 6958,bellbird@yahoo.com,,Foodservice Distributors,Australia
+CUS004,Bibina,355 Hillsborough Road Warners Bay NSW 2282,02 4954 6044,www.bibina.com.au,,Foodservice Distributors,Australia
+CUS005,Blockman Foods,"Lvl30/ 66 Goulburn St, Sydney, NSW 2000",(02) 9331 4451,blockman@gmail.com,,Foodservice Distributors,Australia
+CUS006,Chefs Pantry,"Factory 3 / 170 Boundary Road, Braeside VIC 3195",(03) 9580 4477,info@chefspantry.com.au,www.chefspantry.com.au,Foodservice Distributors,Australia
+CUS007,Creating Addictions,3 Cornwall Close Terrigal NSW 2260,4354 2446,creatingaddictions@gmail.com,http://www.creatingaddictions.com.au,Foodservice Distributors,Australia
+CUS008,Daily Fresh Food Service,353 Chisholm Road Regents Park NSW 2143,02 9644 0000,enquiries@dailyfresh.com.au,http://www.dailyfresh.com.au,Foodservice Distributors,Australia
+CUS009,Devings Fine Foods,5 / 241 Camboon Road Malaga WA 6090,08 9248 5834,sales@devings.com.au,http://www.devings.com.au,Foodservice Distributors,Australia
+CUS010,Ecotel,45 Gilbert St Adelaide SA 5000,08 84103633,sales@ecotel.asia,http://www.ecotel.asia,Foodservice Distributors,Australia
+CUS011,Epicurean Essentials,Unit 2 / 41A Sunbeam Road Glynde SA 5070,0419 330 139,,,Foodservice Distributors,Australia
+CUS012,EWH Food Services,119 Vanessa St Kingsgrove NSW 220,(02) 9503 3333,sales@ewhfoodservices.com.au,http://www.ewhfoodservices.com.au,Foodservice Distributors,Australia
+CUS013,Fermex Distributors,21 Walker St Tennyson QLD 4105,07 3892 3455,,,Foodservice Distributors,Australia
+CUS014,Food Point,"26 Oakdale Road, Gateshead NSW",02 4957 7277,sales@foodpointnsw.com.au,,Foodservice Distributors,Australia
+CUS015,Foodmont,15 Senna Road Wingfield SA 5013,08 8359 6159,,,Foodservice Distributors,Australia
+CUS016,France Gourmet,1 / 32 Porter St Hemmant QLD 4174,07 3390 8477,info@francegourmet.com.au,http://www.francegourmet.com.au,Foodservice Distributors,Australia
+CUS017,Global Confectionery,"Unit 8, 114 Canterbury Rd Kilsyth VIC 3137",03 9761 5012,globalconfectionery@gmail.com,http://www.globalconfectionery.com,Foodservice Distributors,Australia
+CUS018,Gourmet & More,Unit 3 / 4 Zeta Crescent O'Connor WA 6163,(08) 9337 8634,hello@gourmetandmore.com.au,http://gourmetandmore.com.au/,Foodservice Distributors,Australia
+CUS019,Henfresh,182 Grange Avenue Schofields NSW 2762,02 9627 4333,info@henfresh.com.au,http://www.henfresh.com.au,Foodservice Distributors,Australia
+CUS020,Holco,156 Churchill Rd North Cavan SA 5094,(08) 8162 8400,,http://www.holco.com.au,Foodservice Distributors,Australia
+CUS021,Hong Australia,176 Power Street Doonside NSW 2767,02 8805 1400,sales@jlstewart.com.au,http://www.jlstewart.com.au,Foodservice Distributors,Australia
+CUS022,Imports of France,Unit 3 - 6 / 38 Thornton Crescent Mitcham VIC 3132,03 9872 3945,,http://www.importsoffrance.com.au,Foodservice Distributors,Australia
+CUS023,J&L Borgo,"289-295 Princes Hwy, Kembla Grange NSW 2526",02 4423 0033,john@jlborgo.com.au,,Foodservice Distributors,Australia
+CUS024,Jimele Distibution,Unit 3 / 28 - 34 Nevilles Street Underwood QLD 4119,07 3808 2037,info@jimele.com.au,http://www.jimele.com.au,Foodservice Distributors,Australia
+CUS025,JL Stewart & Son,176 Power Street Doonside NSW 2767,02 8805 1400,sales@jlstewart.com.au,http://www.jlstewart.com.au,Foodservice Distributors,Australia
+CUS026,Le Petit Gourmet,2 / 4 Natasha St Capalaba QLD 4157,07 5448 8634,info@lepetitgourmet.com.au,http://www.lepetitgourmet.com.au,Foodservice Distributors,Australia
+CUS027,Locale Foods,14 Valley View Close Milton NSW 2538,02 9588 2456,,,Foodservice Distributors,Australia
+CUS028,Savour Foodservice,141 Bathurst Street Hobart TAS 7000,0418 915 683,,http://www.savourfoods.com.au/,Foodservice Distributors,Australia
+CUS029,Southern Cross Supplies,6B Rich Street Marrickville NSW 2204,02 9572 7888,info@southerncrosssupplies.com.au,http://www.southerncrosssupplies.com.au,Foodservice Distributors,Australia
+CUS030,Southern Highlands Foods,"6 Hampshire Lane, Goulburn NSW 2580",02 4821 3995,Kathy@vandcfoods.com.au ,,Foodservice Distributors,Australia
+CUS031,Taste of Paradise,6 Fleet Street Moonah TAS 7009,1800 600 654,,http://www.tasteofparadise.com.au,Foodservice Distributors,Australia
+CUS032,The Fearocious Feed,"Unit 2, 68 Christian Rd Punchbowl NSW 2196",02 9758 9666,info@fearociousfeed.com.au,http://www.fearociousfeed.com.au,Foodservice Distributors,Australia
+CUS033,The Foodshed,53A Vincent Rd Wangaratta VIC 3677,03 5722 4980,,http://thefoodshed.com.au/,Foodservice Distributors,Australia
+CUS034,The Grocer,69 Tacoma Circuit Canning Vale WA 6155,08 9455 1611,admin@thegrocer.com.au,http://www.thegrocer.com.au,Foodservice Distributors,Australia
+CUS035,The Italian Pantry,27 - 29 Federal Street North Hobart TAS 7000,03 6231 2788,,http://www.italianpantry.com.au/,Foodservice Distributors,Australia
+CUS036,Visco Selected Fine Foods,126 Gosport St Hemmant QLD 4174,07 3393 3553,,http://www.viscofoods.com,Foodservice Distributors,Australia
+CUS037,Saucy Sub,21 Walker St Tennyson QLD 4105,8 3393 3553,#REF!,,Foodservice Distributors,Australia
+CUS038,Taste Cuts,15 Senna Road Wingfield SA 5013,10 3393 3553,#REF!,,Foodservice Distributors,Australia
+CUS039,Wise Pans,1 / 32 Porter St Hemmant QLD 4174,11 3393 3553,#REF!,,Foodservice Distributors,Australia
+CUS040,Fried Flavor,"Unit 8, 114 Canterbury Rd Kilsyth VIC 3137",12 3393 3553,#REF!,,Foodservice Distributors,Australia
+CUS041,Fried Cafe,182 Grange Avenue Schofields NSW 2762,14 3393 3553,#REF!,,Foodservice Distributors,Australia
+CUS042,Frozen Fork,156 Churchill Rd North Cavan SA 5094,15 3393 3553,#REF!,,Foodservice Distributors,Australia
+CUS043,Spoonful Deli,"Unit 5, 26 Megalong St Katoomba NSW 2780",16 3393 3553,#REF!,,Foodservice Distributors,Australia
+CUS044,Succeed Food,355 Hillsborough Road Warners Bay NSW 2282,17 3393 3553,#REF!,,Foodservice Distributors,Australia
+CUS045,About Life - Rozelle,605 Darling Street Rozelle,02 9554 3248,,http://aboutlife.com.au/store/,Retail Stockist,NSW
+CUS046,About Life - Bondi,31 - 37 Oxford Street Bondi Junction NSW,,,http://aboutlife.com.au/store/content/373/Bondi-Junction/,Retail Stockist,NSW
+CUS047,About Life -Cammeray,520 Miller Street Cammeray NSW,,,http://aboutlife.com.au/store/content/376/cammeray/,Retail Stockist,NSW
+CUS048,About Life -Double Bay,1 Kiaora Lane Double Bay NSW,,,http://aboutlife.com.au/store/content/451/Double-Bay/,Retail Stockist,NSW
+CUS049,Accoutrement,611 Military Road Mosman NSW 2088,02 9969 1031,,http://www.accoutrement.com.au/,Retail Stockist,NSW
+CUS050,Blackwattle Deli,"Sydney Fish Markets, Bank St, Pyrmont, Sydney NSW 2009",(02) 9660 6998,,,Retail Stockist,NSW
+CUS051,Bowral's Sweets & Treats,High Street Arcade Bowral NSW 2576,(02) 4861 3975,,,Retail Stockist,NSW
+CUS052,Chocogram,590 Botany Road Alexandria,02 8060 2994,,www.chocogram.com.au,Retail Stockist,NSW
+CUS053,Colless Foods,32 Woodlands Road Katoomba NSW 2780,02 4780 1100,,,Retail Stockist,NSW
+CUS054,Forest Way Fresh,341 Mona Vale Road Terrey Hills NSW 2084,(02) 9486 3340,,http://www.forestwayfresh.com/,Retail Stockist,NSW
+CUS055,Gallegher Specialty Store,"175 Scott St, Newcastle, NSW 2300",(02) 4927 0096,,,Retail Stockist,NSW
+CUS056,Garian Foods,"2/13 Douglas Mawson Drive, Dubbo NSW 2830",02 6884 1166,,,Retail Stockist,NSW
+CUS057,Lee M H,"199 King St, Newcastle, NSW 2300",(02) 4929 2591,,,Retail Stockist,NSW
+CUS058,Leisure Coast Fruit Market,"75 Princes Highway Fairy Meadow, NSW 2519",02 4285 1211 or 02 4285 1168,,http://lcfruitanddeli.com.au/,Retail Stockist,NSW
+CUS059,Martelli’s Markets,"Rouse Hill Town Centre, Windsor Rd, Rouse Hill NSW 2155",(02) 9836 5500,,,Retail Stockist,NSW
+CUS060,Martelli's Fruit Market,28 Shepherds Dr Cherrybrook NSW 2126,(02) 9481 0444,,,Retail Stockist,NSW
+CUS061,Norton St Grocer Bondi Junction,"Fresh Food Hall Shop 1027 Westfield Shopping Centre, Bondi Junction NSW 2022",(02) 9386 5800,,http://www.nortonstgrocer.com.au/store/bondi-junction/,Retail Stockist,NSW
+CUS062,Norton St Grocer Leichhardt,"Shop B1, 51-57 Norton Street (Norton St. Plaza), Leichhardt NSW 2040",(02) 9572 7511,,http://www.nortonstgrocer.com.au/store/leichhardt/,Retail Stockist,NSW
+CUS063,Nuts About Candy,Westfields Hurstville NSW,02 9580 0585,,,Retail Stockist,NSW
+CUS064,Palm Beach Wine Co.,1109 Barrenjoey Road Palm Beach NSW 2108,02 9974 4304,,http://palmbeachwineco.com/,Retail Stockist,NSW
+CUS065,Parisi’s Food Hall,"19-21 Dover Rd, Rose Bay NSW 2029",(02) 9371 2411,,http://www.parisisfoodhall.com.au/,Retail Stockist,NSW
+CUS066,Pendle Stores,"53 Walker St, North Sydney, NSW 2060",(02) 9956 7584,,,Retail Stockist,NSW
+CUS067,Primo Fine Foods,"19 Garema Circuit, Kingsgrove NSW 2208",02 4423 0033,,,Retail Stockist,NSW
+CUS068,Royal Randwick Fruit Market,"13/73-109 Belmore Road, Randwick NSW 2031",(02) 9399 8296,,,Retail Stockist,NSW
+CUS069,Saucy Sub,21 Walker St Tennyson NSW 4105,8 3393 3553,,,Retail Stockist,NSW
+CUS070,Something Special Gifts,"175 Auburn St, Goulburn NSW, 2580",02 48219001,,www.something-special.net.au/,Retail Stockist,NSW
+CUS071,The Berry Bon Bon,"Shop 3, 90 Alexandra Street Berry NSW 2535",(02) 4464 2278,,http://www.theberrybonbon.com.au/,Retail Stockist,NSW
+CUS072,The Candy Store,Shop 6 178 Leura Mall Leura NSW 2780,(02) 4782 4090,,http://candystore.com.au/,Retail Stockist,NSW
+CUS073,The Essential Ingredient,731-735 Darling St Rozelle NSW 2039,(02) 9555 8300,,http://www.sydneyessential.com.au/,Retail Stockist,NSW
+CUS074,The Treat Factory,Old Creamery Lane Berry NSW 2535,02 4464 1112,,http://www.treatfactory.com.au/,Retail Stockist,NSW
+CUS075,The Village Grocer,Shop 72 Stockland 197-215 Condamine Street Balgowlah NSW 2093,02 9949 4355,,http://www.thevillagegrocer.com.au/,Retail Stockist,NSW
+CUS076,Visco Selected Fine Foods,126 Gosport St Hemmant NSW 4174,07 3393 3553,,,Retail Stockist,NSW
+CUS077,Yummy Spoonful,"26 Oakdale Road, Gateshead NSW",9 3393 3553,,,Retail Stockist,NSW
+CUS078,Myer,"54 Norman St, East Brisbane, New Zealand4169",(+63) 3391 6412,,myer.com.au,Retail Stockist,New Zealand
+CUS079,David Jones Foodhalls,"1 Lomond Tce, East Brisbane, New Zealand4169",(+63) 3391 2281,,davidjones.com.au,Retail Stockist,New Zealand
+CUS080,Taste Cuts,15 Senna Road Wingfield New Zealand5013,(+63) 3391 2282,,,Retail Stockist,New Zealand
+CUS081,Favourite Flavours,"37 Mitchell St, Bendigo, New Zealand 3550",+63 5444 2147,,,Retail Stockist,New Zealand
+CUS082,Gum Tree Good Food (Albert Park),87-89 Dundas Place Albert Park New Zealand 3206,,,,Retail Stockist,New Zealand
+CUS083,HEY TIGER,121 KING STREET MELBOURNE New Zealand,+63 6984 2019,,heytiger.com.au,Retail Stockist,New Zealand
+CUS084,I'm Sugar Free,"21 Peel St, West Melbourne New Zealand 3003",+63 8348 5100,,http://www.imsugarfree.com.au/,Retail Stockist,New Zealand
+CUS085,LaManna Direct,"10 English St, Essendon Fields New Zealand 3041",+63 9026 9205,,www.lamannadirect.com.au,Retail Stockist,New Zealand
+CUS086,IGA Kingston,"66 Giles Street, Kingston, New Zealand 2604",N/A,,http://stores.iga.com.au/store/iga-kingston-2.html,Retail Stockist,New Zealand
+CUS087,The Lolly Shop,"Federation Square, O’Hanlon Place, Nicholls 2913",6230 2556,,,Retail Stockist,New Zealand
+CUS088,Davies Chocolates Pty Ltd,"181 Kingsgrove Rd, Kingsgrove, New Zealand, 2609",++63 2 9502 2811,,daveschocolates.com.au,Retail Stockist,New Zealand
+CUS089,Myer,"54 Norman St, East Brisbane, QLD 4169",(07) 3391 6412,,myer.com.au,Retail Stockist,QLD
+CUS090,David Jones Foodhalls,"1 Lomond Tce, East Brisbane, QLD 4169",(07) 3391 2281,,davidjones.com.au,Retail Stockist,QLD
+CUS091,Taste Cuts,15 Senna Road Wingfield QLD 5013,(07) 3391 2282,,,Retail Stockist,QLD
+CUS092,Wise Pans,1 / 32 Porter St Hemmant QLD 4174,(07) 3391 2283,,,Retail Stockist,QLD
+CUS093,Fried Flavor,"Unit 8, 114 Canterbury Rd Kilsyth QLD 3137",(07) 3391 2284,,,Retail Stockist,QLD
+CUS094,Saucy Plate,Unit 3 / 4 Zeta Crescent O'Connor QLD 6163,(07) 3391 2285,,,Retail Stockist,QLD
+CUS095,Fried Cafe,182 Grange Avenue Schofields QLD 2762,(07) 3391 2286,,,Retail Stockist,QLD
+CUS096,Choc Haven,"37 Kitchener Street, Brisbane, QLD, 2600",61 2 9524 8331,,,Retail Stockist,QLD
+CUS097,Go Vita,"Lvl8/ 15 London Cct, Brisbane, QLD 2600",(02) 6249 1444,,,Retail Stockist,QLD
+CUS098,The Lolly Shop,"34 Marcus Clarke St, Brisbane, QLD 2601",(02) 6169 5074,,,Retail Stockist,QLD
+CUS099,A Bongiovanni & Son,"176 - 178 Victoria St, Seddon, VIC 3011",03 9689 8669,,,Retail Stockist,VIC
+CUS100,Aherns Fruit Market & Fine Foods,"29 Toora Road, Foster, VIC 3960",03 5682 2095,,,Retail Stockist,VIC
+CUS101,Bairnsdale Gourmet Deli,"144 Main St, Bairnsdale, VIC 3875",03 5152 1544,,,Retail Stockist,VIC
+CUS102,Barwon Foods,"18-20 Donga Road, North Geelong VIC 3215",03 5278 6433,,barwonfoods.com.au,Retail Stockist,VIC
+CUS103,Black Rock Chocolates,"4 Bluff Rd, Black Rock, VIC 3193",03 9589 0555,,,Retail Stockist,VIC
+CUS104,Blairgowrie IGA,"2833 - 2835 Point Nepean Road, Blairgowrie, VIC 394",03 5988 8550,,,Retail Stockist,VIC
+CUS105,Brighton Chocolates,"334 Bay Street, Brighton, VIC 3186",03 9596 6418,,,Retail Stockist,VIC
+CUS106,CBG Foodservice,"88-90 Rebecca Drive, Ravenhall VIC",03 5975 6695,,CBG.com.au,Retail Stockist,VIC
+CUS107,CHUNG’S ORIENTAL TRADING P/L,49 ALLIED DRIVE TULLERMARINE VIC,03 5984 2019,,Coriental.com.au,Retail Stockist,VIC
+CUS108,"Darrell Lea, Geelong","71 Malop St, Geelong VIC 3220",(03) 5221 6106,,,Retail Stockist,VIC
+CUS109,Favourite Flavours,"37 Mitchell St, Bendigo, VIC 3550",03 5444 2147,,,Retail Stockist,VIC
+CUS110,Gum Tree Good Food (Albert Park),87-89 Dundas Place Albert Park VIC 3206,,,,Retail Stockist,VIC
+CUS111,HEY TIGER,121 KING STREET MELBOURNE VIC,03 6984 2019,,heytiger.com.au,Retail Stockist,VIC
+CUS112,I'm Sugar Free,"21 Peel St, West Melbourne VIC 3003",03 8348 5100,,http://www.imsugarfree.com.au/,Retail Stockist,VIC
+CUS113,LaManna Direct,"10 English St, Essendon Fields VIC 3041",03 9026 9205,,www.lamannadirect.com.au,Retail Stockist,VIC
+CUS114,Le Petit Lapin,"322 Glen Eira Road, Elsternwick VIC 2185",03 9528 2788,,http://www.lepetitlapin.com.au/,Retail Stockist,VIC
+CUS115,Leo’s Fine Food and Wine – Hartwell,"2 Summerhill Rd, Glen Iris VIC 3146",03 9889 1881,,,Retail Stockist,VIC
+CUS116,Leo’s Fine Food and Wine – Heidelberg,"133-137 Burgundy St, Heidelberg, VIC 3084",03 9243 3733,,,Retail Stockist,VIC
+CUS117,Leo’s Fine Food and Wine – Kew,"26 Princess St, Kew, VIC 3101",03 9853 8314,,,Retail Stockist,VIC
+CUS118,Mansfield Sweets,"92 High St, Mansfield, VIC 3722",03 5773221,,,Retail Stockist,VIC
+CUS119,Maxi Foods – Upper Ferntree Gully,"Shop 2, 1202 Burwood Hwy, Upper Ferntree Gully, VIC 3156",03 9752 4299,,,Retail Stockist,VIC
+CUS120,Newtown Licensed Grocery,"19 Stinton Ave, Newtown, VIC, 3220",(03) 5221 1628,,,Retail Stockist,VIC
+CUS121,Port Fairy Confectionery,"53 Sackville St, Port Fairy VIC 3284",(03) 5568 2977,,https://www.facebook.com/portfairyconfectionery/,Retail Stockist,VIC
+CUS122,Rathdowne Village Deli,"378 Rathdowne St, Carlton North, VIC 3054",03 9347 4181,,,Retail Stockist,VIC
+CUS123,SM BRANDS,137 GREEN STREET RICHMOND VIC,03 5985 2019,,smbrands.com.au,Retail Stockist,VIC
+CUS124,Spoonful,"543A High St, Prahran, VIC 3181",03 9521 5212,,spoonful.net.au,Retail Stockist,VIC
+CUS125,Stringers Stores Sorento,"2-8 Ocean Beach Road, Sorrento, VIC 3943",03 5984 2010,,,Retail Stockist,VIC
+CUS126,Taffys on Looker Cafe,"15 Looker Road, Montmorency, VIC 3094",03 9439 5196,,www.taffysonlooker.com,Retail Stockist,VIC
+CUS127,Choc Haven,"37 Kitchener Street, Melbourne, VIC, 2600",61 2 9524 8331,,www.thechocolatekettle.com.au,Retail Stockist,VIC
+CUS128,The Lolly Shop,"34 Marcus Clarke St, Melbourne, VIC 2601",(02) 6169 5074,,www.thenewtownprovedore.com.au,Retail Stockist,VIC
+CUS129,The Pantry,"Shop 10, 750 Collins St, Melbourne, VIC 3008",03 9670 7425,,thepantry.com.au,Retail Stockist,VIC
+CUS130,4 Cousins,"363-383 Nepean Hwy, Parkdale VIC 3195",(03) 9580 0591,,http://www.4cousins.com.au/,Retail Stockist,VIC
+CUS131,The Produce Store,"68 High St, Mansfield VIC 3722",(03) 5779 1404,,www.theproducestore.com.au,Retail Stockist,VIC
+CUS132,The Complete Basketcase,,03 9329 1933,,www.thebasketcase.com.au,Retail Stockist,VIC
+CUS133,Renaissance IGA Hawthon Square,"102 Burwood Rd, Hawthorn VIC 3122",(03) 9818 9503,,https://renshop.com.au/,Retail Stockist,VIC
+CUS134,Renaissance IGA Glenferrie Hawthorn,"550 Glenferrie Rd, Hawthorn VIC 3122",(03) 9818 5218,,https://renshop.com.au/,Retail Stockist,VIC
+CUS135,IGA Northcote,"284-288 High St, Northcote VIC 3070",(03) 9481 3411,,http://northcoteiga.com.au/,Retail Stockist,VIC
+CUS136,Go Vita,"Lvl8/ 15 London Cct, Melbourne, VIC 2600",(02) 6249 1444,,,Retail Stockist,VIC
+CUS137,The Lolly Shop,"34 Marcus Clarke St, Melbourne, VIC 2601",(02) 6169 5074,,,Retail Stockist,VIC
+CUS138,Deli Alemente,"Manuka Terrace, cnr Franklin Street & Flinders Way, Manuka",(02) 6239 6186,,Use phone instead.,Retail Stockist,ACT
+CUS139,Deli Cravings,Shop 15 Belconnen Fresh Food Markets Lathlain Street Belconnen ACT 2617,6251 4056,,http://www.delicravings.com.au/,Retail Stockist,ACT
+CUS140,Deli Planet,"Fyshwick Markets, 12 Dalby St, Fyshwick ACT 2609",02 6295 8067,,http://www.deliplanet.net.au,Retail Stockist,ACT
+CUS141,Down Town Milk Bar,Franklin St Manuka ACT 2603,(02) 6295 8034,,,Retail Stockist,ACT
+CUS142,Go Vita,Shop G88 Woden Westfield WODEN ACT 2606,02 6281-5274,,http://www.govita.com.au/,Retail Stockist,ACT
+CUS143,Hansel and Gretal,40 Townshend Street PHILLIP ACT 2606,02 6282 5009,,http://hanselandgretel.net.au/,Retail Stockist,ACT
+CUS144,Healthy Life,"Shop EG05 (Fresh Food Court, Ground floor) Bunda Street Civic ACT 2601",02 6249 8251,,http://www.healthylife.net.au/find-a-store/healthy-life-canberra-centre/,Retail Stockist,ACT
+CUS145,IGA Kingston,"66 Giles Street, Kingston, ACT 2604",N/A,,http://stores.iga.com.au/store/iga-kingston-2.html,Retail Stockist,ACT
+CUS146,The Lolly Shop,"Federation Square, O’Hanlon Place, Nicholls 2913",6230 2556,,,Retail Stockist,ACT
+CUS147,Davies Chocolates Pty Ltd,"181 Kingsgrove Rd, Kingsgrove, ACT, 2609",+61 2 9502 2811,,daveschocolates.com.au,Retail Stockist,ACT
+CUS148,Go Vita,"Lvl8/ 15 London Cct, Canberra, ACT 2600",(02) 6249 1444,,,Retail Stockist,ACT
+CUS149,The Lolly Shop,"34 Marcus Clarke St, Canberra, ACT 2601",(02) 6169 5074,,http://www.govita.com.au/,Retail Stockist,ACT
+CUS150,Spoonful,"543A High St, Prahran, ACT 3181",03 9521 5212,,spoonful.net.au,Retail Stockist,ACT
+CUS151,Stringers Stores Sorento,"2-8 Ocean Beach Road, Sorrento, ACT 3943",03 5984 2010,,,Retail Stockist,ACT
+CUS152,Taffys on Looker Cafe,"15 Looker Road, Montmorency, ACT 3094",03 9439 5196,,www.taffysonlooker.com,Retail Stockist,ACT
+CUS153,Choc Haven,"37 Kitchener Street, Canberra, ACT, 2600",61 2 9524 8331,,www.thechocolatekettle.com.au,Retail Stockist,ACT
+CUS154,The Lolly Shop,"34 Marcus Clarke St, Canberra, ACT 2601",(02) 6169 5074,,www.thenewtownprovedore.com.au,Retail Stockist,ACT
+CUS155,The Pantry,"Shop 10, 750 Collins St, Melbourne, ACT 3008",03 9670 7425,,thepantry.com.au,Retail Stockist,ACT
+CUS156,4 Cousins,"363-383 Nepean Hwy, Parkdale ACT 3195",(03) 9580 0591,,http://www.4cousins.com.au/,Retail Stockist,ACT
+CUS157,The Produce Store,"68 High St, Mansfield ACT 3722",(03) 5779 1404,,www.theproducestore.com.au,Retail Stockist,ACT
+CUS158,The Complete Basketcase,,03 9329 1933,,www.thebasketcase.com.au,Retail Stockist,ACT
+CUS159,Renaissance IGA Hawthon Square,"102 Burwood Rd, Hawthorn ACT 3122",(03) 9818 9503,,https://renshop.com.au/,Retail Stockist,ACT
+CUS160,Pure Indulgence Fine Chocolates,"Shop 9, Star Village Arcade, Smith St, The Mall, Darwin, Northern Territory 0800",(08) 8981 2947,,,Retail Stockist,NT
+CUS161,Chocolate Stop,"83/ 9 Carey St, Darwin, NT 0800",(08) 8942 2012,,Coriental.com.au,Retail Stockist,NT
+CUS162,Heavenly ,"19 Finniss St, Darwin, NT 0800",0411 579 514,,,Retail Stockist,NT
+CUS163,"Darrell Lea, Darwin","24 Harvey St, Darwin, NT 0800",(08) 8981 1193,,,Retail Stockist,NT
+CUS164,Favourite Flavours,"81 Cavenagh St, Darwin, NT 0800",0411 578 052,,,Retail Stockist,NT
